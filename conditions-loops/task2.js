@@ -1,4 +1,4 @@
-const averageGrade = 99;
+const averageGrade = 81;
 
 switch (true) {
     case averageGrade < 60:
